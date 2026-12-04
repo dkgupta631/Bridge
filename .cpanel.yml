@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/bridgekhco/public_html/Bridge/
+    - /usr/bin/rsync -rlv --exclude='.git' --exclude='.cpanel.yml' --exclude='config.php' ./ $DEPLOYPATH
+    - /bin/chmod 755 $DEPLOYPATH

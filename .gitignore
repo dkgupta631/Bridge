@@ -1,0 +1,34 @@
+# ---- Server-specific config with DB passwords (kept ONLY on the server / local machine) ----
+/config.php
+/configlive.php
+/configp.php
+/configpfdf.php
+/app_api/config/database.php
+
+# ---- Database dumps & backup archives ----
+*.sql
+*.zip
+
+# ---- Logs ----
+error_log
+*.log
+
+# ---- User-uploaded files (live data, stays on the server) ----
+/uploads/**
+!/uploads/**/
+!/uploads/**/.gitkeep
+/img/upload/*
+!/img/upload/.gitkeep
+!/img/upload/logo.png
+
+# ---- Old nested copy of the site / empty folders ----
+/public_html/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---- Local dev tools (not needed on server) ----
+/local-dev/adminer/

@@ -208,7 +208,7 @@ function make_safe($variable)
     <div class="col-md-12  col-sm-12 col-xs-12">
       <div style="margin-bottom:8px;padding-top:2px;width:100%;height:25px;background:#E52740;color:#fff; display:<?php echo $msg; ?>" align="center">Wrong login information</div>
       <div class="panel panel-default" id="loginBox">
-        <div class="panel-heading logpagpan"> <strong> Enter Login Details </strong> </div>
+        <div class="panel-heading logpagpan"> <strong> Enter Login DetailsDK  </strong> </div>
         <div class="panel-body logbod">
           <form onSubmit="return validationForm();" role="form" id="form" method="post">
             <br />
